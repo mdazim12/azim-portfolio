@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-api",
+  "version": "1.0.0",
+  "description": "Portfolio API - Vercel Serverless Functions",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vercel build",
+    "start": "vercel start"
+  },
+  "dependencies": {
+    "mongoose": "^9.3.3",
+    "firebase-admin": "^11.11.0",
+    "cors": "^2.8.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
