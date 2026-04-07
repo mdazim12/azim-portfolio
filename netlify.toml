@@ -1,6 +1,8 @@
 [build]
-  command = "cd portfolio-frontend && npm run build"
-  publish = "portfolio-frontend/.next"
+  # Removed "cd portfolio-frontend &&" because you are already in that folder
+  command = "npm run build"
+  # Changed path to just ".next"
+  publish = ".next"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
