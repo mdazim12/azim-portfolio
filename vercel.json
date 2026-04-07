@@ -1,6 +1,14 @@
 {
   "version": 2,
+  "buildCommand": "cd portfolio-frontend && npm run build",
+  "outputDirectory": "portfolio-frontend/.next",
+  "installCommand": "cd portfolio-frontend && npm install",
+  "framework": "nextjs",
   "builds": [
+    {
+      "src": "portfolio-frontend/package.json",
+      "use": "@vercel/next"
+    },
     {
       "src": "api/**/*.js",
       "use": "@vercel/node"
@@ -10,14 +18,10 @@
     {
       "src": "/api/(.*)",
       "dest": "/api/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/portfolio-frontend/$1"
     }
-  ],
-  "env": {
-    "MONGODB_URI": "@mongodb-uri",
-    "FIREBASE_PROJECT_ID": "@firebase-project-id",
-    "FIREBASE_PRIVATE_KEY": "@firebase-private-key",
-    "FIREBASE_CLIENT_EMAIL": "@firebase-client-email",
-    "ADMIN_TOKEN": "@admin-token",
-    "FRONTEND_URL": "@frontend-url"
-  }
+  ]
 }

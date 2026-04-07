@@ -224,10 +224,10 @@ git push -u origin main
    - Build Command: (leave empty for serverless functions)
    - Output Directory: (leave empty)
 
-5. Add Environment Variables:
-   ```
-   MONGODB_URI=mongodb+srv://azim_portfolio:azim_portfolio@cluster0.gciks.mongodb.net/?appName=Cluster0
-   FIREBASE_PROJECT_ID=your-firebase-project-id
+ 5. Add Environment Variables:
+    ```
+    MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/?appName=Cluster0
+    FIREBASE_PROJECT_ID=your-firebase-project-id
    FIREBASE_PRIVATE_KEY="your-firebase-private-key"
    FIREBASE_CLIENT_EMAIL=your-firebase-client-email
    ADMIN_TOKEN=generate-secure-random-token-here

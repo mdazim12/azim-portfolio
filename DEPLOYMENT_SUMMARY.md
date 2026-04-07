@@ -73,10 +73,10 @@ Your Firebase credentials are still placeholders. You need to:
      - Build Command: (leave empty)
      - Output Directory: (leave empty)
 
-3. **Add Environment Variables in Vercel**
-   ```
-   MONGODB_URI=mongodb+srv://azim_portfolio:azim_portfolio@cluster0.gciks.mongodb.net/?appName=Cluster0
-   FIREBASE_PROJECT_ID=your-actual-firebase-project-id
+ 3. **Add Environment Variables in Vercel**
+    ```
+    MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/?appName=Cluster0
+    FIREBASE_PROJECT_ID=your-actual-firebase-project-id
    FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nyour-actual-private-key\n-----END PRIVATE KEY-----"
    FIREBASE_CLIENT_EMAIL=firebase-adminsdk@your-project-id.iam.gserviceaccount.com
    ADMIN_TOKEN=generate-a-secure-random-token-here
